@@ -1,5 +1,10 @@
 .venv/
 venv/
+.idea/
 __pycache__/
 *.pyc
 .env
+*.db
+anomaly_results*.csv
+model_results*.csv
+time_series_forecast.csv
